@@ -33,6 +33,7 @@ Postgraduate Diploma in Disaster Management, University of Ladakh · B.Sc. (Hons
 | [RustGIS](https://github.com/opengeos/RustGIS) | [Legend docs and Format pane: class labels are drawn at 17/18 of the text size](https://github.com/opengeos/RustGIS/pull/4298) | ![](https://img.shields.io/github/pulls/detail/state/opengeos/RustGIS/4298?label=) |
 | [RustGIS](https://github.com/opengeos/RustGIS) | [`layer.marker` says when a size is set to its 1 to 80 point limit](https://github.com/opengeos/RustGIS/pull/4272) | ![](https://img.shields.io/github/pulls/detail/state/opengeos/RustGIS/4272?label=) |
 | [RustGIS](https://github.com/opengeos/RustGIS) | [A grid type change says which steps it cleared](https://github.com/opengeos/RustGIS/pull/4337) | ![](https://img.shields.io/github/pulls/detail/state/opengeos/RustGIS/4337?label=) |
+| [RustGIS](https://github.com/opengeos/RustGIS) | [Converting locked labels to annotation keeps the annotation's labels showing](https://github.com/opengeos/RustGIS/pull/4340) | ![](https://img.shields.io/github/pulls/detail/state/opengeos/RustGIS/4340?label=) |
 
 [All my RustGIS pull requests](https://github.com/opengeos/RustGIS/pulls?q=is%3Apr+author%3AKhansuhai)
 
